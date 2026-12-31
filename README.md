@@ -1,4 +1,4 @@
-# Superstore Sales Analysis (Excel)
+# Superstore Profit Analysis (Excel)
 
 ![Dashboard](dashboard.png)
 
